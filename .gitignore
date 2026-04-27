@@ -1,0 +1,16 @@
+# Временные файлы сборки
+build/
+bin/
+obj/
+*.o
+*.a
+*.so
+
+# Файлы Qt/CMake
+CMakeLists.txt.user
+.cmake/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+*_autogen/
